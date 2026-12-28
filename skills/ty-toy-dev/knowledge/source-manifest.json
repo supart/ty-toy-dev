@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.1.0",
+  "source_mode": "summary",
+  "baseline_date": "2026-12-19",
+  "sources": [
+    {
+      "id": "sdk-markdown",
+      "url": "https://www.bilibili.com/toy/publish/sdk",
+      "title": "Toy JS SDK 能力清单",
+      "source_updated_date": "2026-12-18",
+      "sha256": "5d5ecb8a24e5bfbcc15efb2e33c56012ec492e134b3abf061c69a32757f7342c",
+      "bytes": 73425,
+      "retrieved_at": "2026-12-19T14:25:31+08:00",
+      "original_bytes_bundled": false
+    },
+    {
+      "id": "sdk-types",
+      "url": "https://www.bilibili.com/toy/publish/sdk",
+      "title": "Toy JS SDK 类型声明（面向创作者）",
+      "source_updated_date": null,
+      "sha256": "2e539679327fd1e0b16bb787e083594142bb6294ec23b35b8ca806b00136472b",
+      "bytes": 66591,
+      "retrieved_at": "2026-12-19T14:25:31+08:00",
+      "original_bytes_bundled": false
+    },
+    {
+      "id": "announcement",
+      "url": "https://www.bilibili.com/opus/1282361334969663494",
+      "title": "【更新日志26.12.16】Toy开启新版详情页并调整链接跳转规则，新增分档充电、站内跳转、审核申诉等能力",
+      "source_updated_date": "2026-12-16 17:04",
+      "sha256": "153e5c4bbc7362c48af10b6edd3b6294bd9a4d7d35b574ec4e2821266a38aa10",
+      "bytes": 4091,
+      "retrieved_at": "2026-12-17T16:14:39+08:00",
+      "original_bytes_bundled": false
+    }
+  ],
+  "local_summaries": [
+    {
+      "path": "SDK能力摘要.md",
+      "sha256": "7a6f85888415c7261dda544bf46d5236a46f5a27c78b53f3d04c16fab71a1250"
+    },
+    {
+      "path": "SDK能力索引.json",
+      "sha256": "9a00b16687900a2b64d4b150bf5a81521a98802d00c2422151c6c7eaeae06099"
+    }
+  ]
+}

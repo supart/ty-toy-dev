@@ -1,0 +1,6 @@
+interface:
+  display_name: "B站 Toy 游戏开发助手"
+  short_description: "核对 Toy SDK，闭环排查问题并按仅链接流程发布"
+  default_prompt: "使用 $ty-toy-dev，先读取项目上下文并核对官方 SDK，再复现、修复、验证并按默认仅链接流程更新 Toy。"
+policy:
+  allow_implicit_invocation: true
