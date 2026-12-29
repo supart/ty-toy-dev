@@ -4,7 +4,7 @@
 
 `ty-toy-dev` is a community-maintained Skill for Codex and other assistants that support `SKILL.md`. It helps developers locate official Toy SDK documentation, compare platform updates, and implement account linking, author interaction tasks, unlocks, cloud saves, rankings and sharing. This project is independent of Bilibili.
 
-**Version 0.2.0 is synced to GitHub.** This repository contains the Skill, reference documents, tools, and Chinese detail page; no Toy game package has been uploaded or publicly released. The bundled baseline was collected on December 19, 2026. The official Markdown identifies December 18, 2026 as its update date. The summary contains 43 SDK methods and 5 separately classified platform capabilities. This date does not establish that the live documentation is unchanged.
+**Version 0.3.0** adds reusable task and reward rules: guest claims remain usable locally, cloud sync follows an explicit player action, and persisted notices from older versions must migrate without blocking play. This repository contains the Skill, reference documents, tools, and Chinese detail page; no Toy game package has been uploaded or publicly released. The bundled baseline was collected on December 19, 2026. The official Markdown identifies December 18, 2026 as its update date. The summary contains 43 SDK methods and 5 separately classified platform capabilities. This date does not establish that the live documentation is unchanged.
 
 ## Install
 

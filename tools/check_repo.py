@@ -65,7 +65,7 @@ def check(root=ROOT):
                 resolved = (p.parent / target).resolve()
                 if not resolved.is_relative_to(root) or not resolved.exists():
                     errors.append(label + " has invalid local link " + target)
-    for name in ("LICENSE", "NOTICE.md", "VERSION"):
+    for name in ("LICENSE", "NOTICE.md", "VERSION", "CHANGELOG.md"):
         if (root / name).read_bytes() != (skill / name).read_bytes():
             errors.append("Root and Skill differ in " + name)
     lookup = load_module(skill / "scripts/lookup_sdk.py", "toy_lookup_check")

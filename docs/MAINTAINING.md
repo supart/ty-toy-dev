@@ -32,6 +32,6 @@ Skill 内的 knowledge 目录包含以下文件。
 
 ## 发布前维护
 
-同步根目录与 Skill 内 VERSION、LICENSE、NOTICE.md。运行 README 的全部本地检查，检查两个 ZIP 解压后的独立使用能力。GitHub 工作流的跨平台矩阵只有在远端实际执行后才能记作通过。
+同步根目录与 Skill 内 VERSION、LICENSE、NOTICE.md、CHANGELOG.md。运行 README 的全部本地检查，检查两个 ZIP 解压后的独立使用能力。GitHub 工作流的跨平台矩阵只有在远端实际执行后才能记作通过。
 
 PROJECT_CONTEXT.md、日期记录、私人归档和构建产物不进入公开源文件列表。根目录的 .gitignore 及打包白名单共同控制范围，仍须检查 git 状态和最终 ZIP 清单。
