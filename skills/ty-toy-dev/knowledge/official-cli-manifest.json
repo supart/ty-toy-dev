@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-30",
+  "cli_page": {
+    "url": "https://www.bilibili.com/toy/publish/sdk/cli",
+    "title": "Toy CLI 官方文档",
+    "observed_latest_version": "0.10.0",
+    "retrieved_at": "2026-12-30T07:49:47Z"
+  },
+  "official_skill": {
+    "url": "https://github.com/bilibili/toy/tree/main/skills/toy",
+    "skill_name": "toy",
+    "retrieved_at": "2026-12-30T07:49:47Z"
+  },
+  "bundled_files": [
+    {
+      "path": "references/official-cli-installation.md",
+      "sha256": "17cb06ccacaf8984741cc5af65efdb0f7affdc06e30931e37a7e085e3d6760cd",
+      "bytes": 1651
+    },
+    {
+      "path": "references/official-cli-error-codes.md",
+      "sha256": "ff6ed102327a709f08b9941cbc09e37fb69428812f4d63f861276dde35e0266a",
+      "bytes": 4565
+    },
+    {
+      "path": "references/official-cli-content-checklist.md",
+      "sha256": "d4692ba52e7b63e7dd824ad9f17437b4d3fc4196b9ed58903a53dfd10733a4ec",
+      "bytes": 20304
+    },
+    {
+      "path": "scripts/toy_doctor.py",
+      "sha256": "cc62d37534f2f5dfd248bdd345086c315fc1784763692882e7f7620b0b241b92",
+      "bytes": 40431
+    }
+  ]
+}

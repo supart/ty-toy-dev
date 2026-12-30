@@ -4,7 +4,7 @@
 
 `ty-toy-dev` is a community-maintained Skill for Codex and other assistants that support `SKILL.md`. It helps developers locate official Toy SDK documentation, compare platform updates, and implement account linking, author interaction tasks, unlocks, cloud saves, rankings and sharing. This project is independent of Bilibili.
 
-**Version 0.3.0** adds reusable task and reward rules: guest claims remain usable locally, cloud sync follows an explicit player action, and persisted notices from older versions must migrate without blocking play. This repository contains the Skill, reference documents, tools, and Chinese detail page; no Toy game package has been uploaded or publicly released. The bundled baseline was collected on December 19, 2026. The official Markdown identifies December 18, 2026 as its update date. The summary contains 43 SDK methods and 5 separately classified platform capabilities. This date does not establish that the live documentation is unchanged.
+**Version 0.4.0** aligns the Skill with the official Toy CLI and official Toy Skill. It adds installation, login, `--help-json` discovery, preview and review submission, creator statistics, video binding, shared saves and CI credential workflows, plus content prechecks and an official source snapshot verifier. This repository contains the Skill, reference documents, tools, and Chinese detail page; no Toy game package has been uploaded or publicly released. The bundled SDK baseline was collected on December 19, 2026 and the CLI reference baseline on December 30, 2026. These dates do not establish that the live documentation is unchanged.
 
 ## Install
 
@@ -60,6 +60,16 @@ python -X utf8 skills/ty-toy-dev/scripts/verify_toy_package.py \
 ```
 
 The report includes file count, byte size, and SHA-256. See the [publishing workflow](skills/ty-toy-dev/references/publish-workflow.md) for link-only defaults and update steps.
+
+Before a Toy CLI publish, run the content precheck and official snapshot verifier:
+
+```sh
+python -X utf8 skills/ty-toy-dev/scripts/toy_doctor.py \
+  "<toy-directory-or-zip>"
+python -X utf8 skills/ty-toy-dev/scripts/verify_official_cli_snapshot.py
+```
+
+See the [official CLI workflow](skills/ty-toy-dev/references/official-cli-workflow.md) for installation, command discovery, preview confirmation and recovery.
 
 ## Verify and package locally
 

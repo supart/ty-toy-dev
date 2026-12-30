@@ -10,7 +10,7 @@
 
 项目详情页：[打开中文详情页](docs/index.html)
 
-当前版本为 **0.3.0**。新增通用任务与奖励设计规则，明确游客本机领奖、玩家主动触发云同步，以及旧版提示的迁移与回归要求。本仓库公开的是 Skill、参考文档、工具和中文详情页；Toy 游戏包仍未上传或公开发布。随包知识基线为 2026-12-19，所依据的官方 Markdown 标注更新于 2026-12-18，包含 43 个 SDK 方法及 5 项单独分类的平台能力。基线日期不保证官方此刻未更新。
+当前版本为 **0.4.0**。本次对照官方 Toy CLI 和官方 Toy Skill，补齐安装、登录、参数发现、预览审核、统计查询、视频绑定、共享存档和 CI 凭证等创作者工作流，并加入内容预检与官方资料快照校验。本仓库公开的是 Skill、参考文档、工具和中文详情页；Toy 游戏包仍未上传或公开发布。随包 SDK 知识基线为 2026-12-19，CLI 参考基线为 2026-12-30。基线日期不保证官方此刻未更新。
 
 ## 能做什么
 
@@ -23,6 +23,10 @@
 - 按问题闭环复现、分类、最小修复、分层验证和交接，减少重复提问与重复检查。
 - 上传或更新 Toy 默认采用“链接访问/仅链接可见”，并保留公开发布授权边界。
 - 用只读 ZIP 工具检查入口、CRC、路径、SourceMap、调试标记、受限文件和包哈希。
+- 按官方 Toy CLI 处理安装、登录、版本检查、`--help-json` 参数发现、创建、更新、预览和审核提交。
+- 查询 CLI 支持的统计、通知、视频绑定、共享存档和 Deploy Token 工作流。
+- 用 `toy_doctor.py` 预检 Toy 目录、ZIP、HTML 体积、资源路径、slug、封面和限流风险。
+- 区分网页发布和 CLI 发布；CLI 提交必须经过“预检、预览、明确确认、提交审核”。
 
 接口提供状态查询，不等于平台许可任意激励设计。Skill 会要求分别核实能力与政策，也会区分资料核对、本地 Mock 和真实宿主验收。
 
@@ -81,6 +85,16 @@ python -X utf8 skills/ty-toy-dev/scripts/verify_toy_package.py `
 ```
 
 脚本不会解压或修改输入 ZIP；报告包含文件数量、字节数和 SHA-256。发布默认和新建/更新步骤见 [发布流程](skills/ty-toy-dev/references/publish-workflow.md)。
+
+Toy CLI 发布前的内容预检和官方资料快照校验：
+
+```powershell
+python -X utf8 skills/ty-toy-dev/scripts/toy_doctor.py `
+  "<toy-directory-or-zip>"
+python -X utf8 skills/ty-toy-dev/scripts/verify_official_cli_snapshot.py
+```
+
+CLI 的安装、命令发现、预览确认和错误恢复见 [官方 CLI 工作流](skills/ty-toy-dev/references/official-cli-workflow.md)。
 
 ## 本地验证与打包
 

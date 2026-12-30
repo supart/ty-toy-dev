@@ -95,7 +95,7 @@
     <header>
       <img class="cover" src="assets/cover.png" alt="B站 Toy 游戏开发助手封面">
       <div class="intro">
-        <span class="eyebrow">ty-toy-dev · 0.3.0 通用任务规则版</span>
+        <span class="eyebrow">ty-toy-dev · 0.4.0 Toy CLI 工作流版</span>
         <h1>B站 Toy 游戏开发助手</h1>
         <p class="lead">把 Toy 项目从官方 SDK 核对、问题复现和最小修复，推进到分层验证、链接更新和清晰交接。</p>
         <div class="actions">
@@ -109,7 +109,7 @@
       <article class="card">
         <div class="icon">📚</div>
         <h2>官方资料核对</h2>
-        <p>先读随包知识和项目上下文，再用离线检索定位方法、DTO、错误、环境限制和平台公告。</p>
+        <p>先读随包知识和项目上下文，再用离线检索定位 SDK 方法、CLI 命令、错误、环境限制和平台公告。</p>
       </article>
       <article class="card">
         <div class="icon">🛠️</div>
@@ -118,8 +118,8 @@
       </article>
       <article class="card">
         <div class="icon">🔗</div>
-        <h2>仅链接发布</h2>
-        <p>上传或更新默认使用链接访问；公开发布和已有公开作品的可见性变更保留明确授权边界。</p>
+        <h2>CLI 与网页发布</h2>
+        <p>按官方 CLI 或发布网页分流；CLI 发布经过内容预检、预览、明确确认和审核提交。</p>
       </article>
     </section>
 
@@ -136,9 +136,17 @@
 
     <section class="section">
       <h2>发布包只读检查</h2>
-      <p>发布前检查入口、CRC、路径、重复文件、SourceMap、调试标记、受限扩展名和 SHA-256。脚本不解压、不修改输入 ZIP。</p>
+      <p>项目专用工具检查入口、CRC、路径、重复文件、SourceMap、调试标记和 SHA-256；官方 CLI 预检还会检查资源路径、HTML 体积、slug、封面和限流风险。</p>
       <pre class="code">python -X utf8 skills/ty-toy-dev/scripts/verify_toy_package.py \
-  "&lt;path-to-toy.zip&gt;" --json-out "&lt;report.json&gt;"</pre>
+  "&lt;path-to-toy.zip&gt;" --json-out "&lt;report.json&gt;"
+
+python -X utf8 skills/ty-toy-dev/scripts/toy_doctor.py \
+  "&lt;toy-directory-or-zip&gt;"</pre>
+    </section>
+
+    <section class="section">
+      <h2>官方 CLI 发布闸门</h2>
+      <p>安装并登录后先用 <code>toy --help-json</code> 发现当前命令，再完成预览。只有用户明确确认预览内容后，才提交审核；网页发布继续保留仅链接默认和公开授权边界。</p>
     </section>
 
     <section class="section">

@@ -1,27 +1,14 @@
-# 变更记录
+# Changelog
+
+## 0.4.0 — 2026-12-30
+
+- Added the official Toy CLI workflow with dynamic `--help-json` discovery, JSON output guidance, login recovery, preview-confirm-submit gating, and creator-operation boundaries.
+- Added vendored official CLI installation, error-code, content-checklist references and `scripts/toy_doctor.py` for directory, ZIP, and HTML prechecks.
+- Split web publishing from CLI publishing and clarified the role of the project-specific ZIP verifier.
+- Added official CLI and Toy Skill sources to the source manifest and documented coexistence with the SDK-focused skill.
 
 ## 0.3.0 — 2026-12-29
 
-- 新增通用任务与奖励规则，拆分本机领取、登录核验、云端同步以及 `claimed`、`synced`、`pending`、`unknown` 等状态。
-- 规定任务页与领奖不自动触发登录专用接口、云档或导航；玩家明确点击后才同步，失败时本机奖励仍可使用。
-- 补充旧版持久化同步提示迁移规则和带旧浏览器存档的回归用例，避免旧提示重开登录流程或阻断试玩。
-- 在 Skill 入口增加通用任务路由，并整理相关项目经验。
-
-## 0.2.0 — 2026-12-28
-
-继续本地开源准备，尚未上传或发布。
-
-- 固化问题复现、分类、最小修复、分层验证和交接流程。
-- 固化 Toy 新建和更新默认使用“链接访问/仅链接可见”，公开发布需要明确授权。
-- 增加只读 `verify_toy_package.py`，输出 ZIP 文件数量、字节数、SHA-256，并检查入口、CRC、路径、SourceMap、调试标记和受限文件。
-- 同步 Skill 参考文档、代理提示和中英文 README。
-
-## 0.1.0 — 2026-12-19
-
-本地开源准备，尚未上传或发布。
-
-- 将 Toy 开发 Skill 整理为独立、可迁移的目录。
-- 提供 43 个方法及 5 项平台能力的随包摘要，保留官方来源和原件指纹。
-- 保留外部本地知识库选项，默认不依赖作者机器路径。
-- 整理账号云档、三连任务、解锁回执、调试发布、榜单分享与更新核查经验。
-- 增加本地安装、离线校验、打包、测试和 GitHub 检查工作流。
+- Consolidated the reusable task and reward lifecycle: local claim, explicit account verification and cloud sync, and distinct `claimed`, `synced`, `pending`, and `unknown` states.
+- Added migration guidance for persisted sync notices from older game versions. Legacy UI messages must not become authoritative reward state, reopen login flows, or block play.
+- Added a regression case for upgrading with existing local task data and stale sync notices.
